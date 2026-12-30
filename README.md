@@ -1,136 +1,101 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=750&lines=Hi%2C+I'm+Chirra+Pushkar+%F0%9F%91%8B;Building+Self-Correcting+Agentic+AI;GPU-Accelerated+Video+%26+Audio+Pipelines;Smart+India+Hackathon+2025+Finalist;Backend+Systems+%26+Offline-First+Edge+AI" alt="Typing SVG" />
 
-  <p align="center">
-    <strong>AI Systems & Backend Engineer | CSE (AI/ML)</strong>
-  </p>
+  <img src="./assets/profile-aura.svg" width="100%" alt="Chirra Pushkar — AI Systems and Backend Engineering. Intelligence, engineered for reality." />
 
-  <p align="center">
-    <a href="https://github.com/Pushkar0655g"><img src="https://img.shields.io/badge/Specialization-Agentic_AI_%26_Systems-0ea5e9?style=for-the-badge&logoColor=white" /></a>
-    <a href="https://github.com/Pushkar0655g/MAITRI-AI-Astronaut-Companion"><img src="https://img.shields.io/badge/Recognition-SIH_2025_Finalist-f59e0b?style=for-the-badge&logoColor=white" /></a>
-    <a href="https://github.com/Pushkar0655g/Vividha_Hub_V2"><img src="https://img.shields.io/badge/Performance-10x_GPU_Optimization-10b981?style=for-the-badge&logoColor=white" /></a>
-  </p>
+  <br />
+
+  **CSE (AI/ML) undergraduate · AI systems · Backend engineering**
+
+  <p>Building intelligent systems that can reason, verify, and operate beyond the cloud.</p>
+
+  <a href="#selected-work">Selected work</a> &nbsp;·&nbsp;
+  <a href="#engineering-stack">Engineering stack</a> &nbsp;·&nbsp;
+  <a href="#activity">Activity</a>
+
 </div>
 
 ---
 
-### 🧬 Architectural Philosophy & Focus
+## Selected work
 
-```
-┌─────────────────────────────────────────────────────────────────────────────────┐
-│                           PUSH-KAR // SYSTEM DESIGN                             │
-├─────────────────────────────────────────────────────────────────────────────────┤
-│                                                                                 │
-│   [ Multimodal Audio/Video ] ──► [ GPU Pipeline: CUDA Batching & Separation ]   │
-│                                                │                                │
-│                                                ▼                                │
-│   [ Agentic Reasoning Loops ] ─► [ Closed-Loop: Deterministic Fact-Checking ]  │
-│                                                │                                │
-│                                                ▼                                │
-│   [ Edge / Offline AI ]      ──► [ Zero-Connectivity High-Reliability Embeds ] │
-│                                                │                                │
-│                                                ▼                                │
-│   [ Observability ]          ──► [ LangSmith Benchmarking & LLM-as-Judge ]     │
-│                                                                                 │
-└─────────────────────────────────────────────────────────────────────────────────┘
-```
-
-> *"Deterministic verification over blind probabilistic generation. True reliability in AI begins where unchecked hallucinations are systematically filtered."*
-
----
-
-### 🏆 GitHub Milestones & Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Pushkar0655g&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&margin-h=4" alt="GitHub Trophies" />
-</div>
-
----
-
-### 🚀 Highlighted Engineering Deployments
+I gravitate toward difficult engineering problems: grounding language models in evidence, accelerating multimedia pipelines, and making systems reliable when real-world conditions are unpredictable.
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3 align="left">🤖 <a href="https://github.com/Pushkar0655g/climate-policy-briefing-agent">Climate Policy Briefing Agent</a></h3>
-      <p>An autonomous, closed-loop agentic briefing pipeline for policy makers. Features automated atomic claim extraction, source-grounded fact-checking, media bias auditing, and self-correcting revision.</p>
-      <ul>
-        <li><b>Self-Correction Loop:</b> Prunes unverified/hallucinated assertions before final document release.</li>
-        <li><b>Evaluation Suite:</b> Fully instrumented with <b>LangSmith</b> (Faithfulness, Bias Neutrality, Conciseness, Source Coverage).</li>
-      </ul>
-      <p><code>Python</code> <code>LangChain</code> <code>LangSmith</code> <code>OpenRouter</code> <code>Pydantic v2</code></p>
+      <h3><a href="https://github.com/Pushkar0655g/Vividha_Hub_V2">Vividha Hub V2</a></h3>
+      <p><strong>Multimodal AI / GPU pipelines</strong></p>
+      <p>End-to-end multilingual video dubbing with speaker-aware synthesis, background music preservation, and audio synchronization.</p>
+      <p><code>Python</code> <code>PyTorch</code> <code>Whisper</code> <code>FFmpeg</code> <code>Electron</code></p>
+      <a href="https://github.com/Pushkar0655g/Vividha_Hub_V2">Explore repository ↗</a>
     </td>
     <td width="50%" valign="top">
-      <h3 align="left">🎙️ <a href="https://github.com/Pushkar0655g/Vividha_Hub_V2">Vividha Hub V2</a></h3>
-      <p>Scalable, speaker-aware video dubbing and localization engine with speaker-preserving voice cloning, vocal/BGM isolation, and multilingual synthesis.</p>
-      <ul>
-        <li><b>10x Faster Processing:</b> GPU-optimized multi-stage batching pipeline for complex audio-visual transformations.</li>
-        <li><b>Vocal Integrity:</b> Isolates background acoustics while preserving individual vocal profiles.</li>
-      </ul>
-      <p><code>PyTorch</code> <code>Whisper</code> <code>CUDA</code> <code>FastAPI</code> <code>Audio DSP</code></p>
+      <h3><a href="https://github.com/Pushkar0655g/climate-policy-briefing-agent">Climate Policy Briefing Agent</a></h3>
+      <p><strong>Agentic AI / Verification</strong></p>
+      <p>Closed-loop policy briefing pipeline built around automated claim extraction, source-grounded fact-checking, and self-correcting revision.</p>
+      <p><code>Python</code> <code>LangChain</code> <code>LangSmith</code> <code>Pydantic</code></p>
+      <a href="https://github.com/Pushkar0655g/climate-policy-briefing-agent">Explore repository ↗</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3 align="left">🛰️ <a href="https://github.com/Pushkar0655g/MAITRI-AI-Astronaut-Companion">MAITRI AI Astronaut Companion</a></h3>
-      <p>Offline-first multimodal AI assistant engineered for mission-critical space environments with zero network connectivity.</p>
-      <ul>
-        <li><b>Recognition:</b> <b>Smart India Hackathon (SIH) 2025 Finalist</b> (Built in a 24-hr sprint).</li>
-        <li><b>Edge Architecture:</b> Local quantized models + RAG for technical procedure navigation.</li>
-      </ul>
-      <p><code>Offline NLP</code> <code>Quantized LLMs</code> <code>Edge RAG</code> <code>Python</code></p>
+      <h3><a href="https://github.com/Pushkar0655g/MAITRI-AI-Astronaut-Companion">MAITRI</a></h3>
+      <p><strong>Offline AI / Local inference</strong></p>
+      <p>Offline voice-based astronaut companion prototype with emotion detection, local language models, retrieval, and mission logs.</p>
+      <p><strong>SIH 2025 college final round · Team leader · 24-hour prototype</strong></p>
+      <p><code>Ollama</code> <code>Gemma</code> <code>Whisper</code> <code>RAG</code></p>
+      <a href="https://github.com/Pushkar0655g/MAITRI-AI-Astronaut-Companion">Explore repository ↗</a>
     </td>
     <td width="50%" valign="top">
-      <h3 align="left">⚡ <a href="https://github.com/Pushkar0655g/smartdialer">Smart Dialer</a></h3>
-      <p>Automated communication pipeline and workflow management utility delivering robust API integrations and event dispatching.</p>
-      <ul>
-        <li><b>Architecture:</b> Resilient error-handling, webhook orchestration, and telemetry.</li>
-      </ul>
-      <p><code>Python</code> <code>REST APIs</code> <code>Event-Driven</code> <code>Automation</code></p>
+      <h3><a href="https://github.com/Pushkar0655g/smartdialer">SmartDialer</a></h3>
+      <p><strong>Backend systems / Reliability</strong></p>
+      <p>Predictive and progressive dialing prototype with deterministic safety controls, idempotent events, state machines, and crash recovery.</p>
+      <p><strong>+15 percentage points in agent utilization</strong> in a simulated comparison.</p>
+      <p><code>Python</code> <code>SQLite</code> <code>Concurrency</code> <code>Testing</code></p>
+      <a href="https://github.com/Pushkar0655g/smartdialer">Explore repository ↗</a>
     </td>
   </tr>
 </table>
 
+**Also building:** [SpecPedia](https://github.com/Pushkar0655g/specpedia) — an AI-powered smartphone encyclopedia with grounded recommendations, comparisons, and a catalog of over 100 devices.
+
+[Explore all repositories →](https://github.com/Pushkar0655g?tab=repositories)
+
 ---
 
-### 🛠️ Core Technical Arsenal
+## Engineering stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,pytorch,fastapi,docker,postgres,linux,bash,git,postman,nodejs,cpp,js&perline=6" alt="Tech Arsenal" />
+  <img src="https://skillicons.dev/icons?i=python,pytorch,fastapi,docker,postgres,linux,git,nodejs,js,react&perline=10" alt="Python, PyTorch, FastAPI, Docker, PostgreSQL, Linux, Git, Node.js, JavaScript and React" />
 </div>
 
-<br/>
-
-<details>
-<summary><b>🔍 Expand Detailed Tech Stack by Domain</b></summary>
-<br/>
-
-| Domain | Technologies & Frameworks |
+| Focus | Tools & technologies |
 | :--- | :--- |
-| **AI / Machine Learning** | PyTorch, LangChain, LangSmith, Whisper, Transformers, RAG, Pydantic, Agentic Workflows, OpenRouter |
-| **Backend & APIs** | FastAPI, Flask, Node.js, RESTful APIs, Webhooks, Microservices |
-| **Databases & Storage** | PostgreSQL, SQLite, Vector Stores, Redis |
-| **Systems & Infrastructure** | Linux / Bash, Docker, CUDA GPU Acceleration, Git, Postman |
+| **Agentic AI** | LangChain, LangSmith, Transformers, RAG, Ollama, Pydantic |
+| **Multimodal AI** | Whisper, PyTorch, CUDA, Demucs, Pyannote, FFmpeg |
+| **Backend engineering** | Python, FastAPI, Node.js, REST APIs, PostgreSQL, SQLite |
+| **Systems & tooling** | Linux, Docker, Git, Electron |
 
-</details>
+## Engineering principles
 
----
-
-### 📊 Real-Time GitHub Activity & Analytics
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Pushkar0655g&theme=tokyo-night&hide_border=true&area=true" width="95%" alt="Activity Graph" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Pushkar0655g&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="155" alt="GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Pushkar0655g&theme=tokyonight&hide_border=true" height="155" alt="GitHub Streak" />
-</div>
+- **Verify before trusting:** ground model outputs in evidence and evaluate failure modes.
+- **Design for constraints:** latency, GPU memory, connectivity, and recovery matter.
+- **Build for reliability:** deterministic controls, measurable behavior, and clean architecture.
 
 ---
 
+## Activity
+
 <div align="center">
-  <sub>Engineered by <strong>Chirra Pushkar</strong> • Powered by clean architecture, GPU optimization, and verifiable AI</sub>
+  <a href="https://github.com/Pushkar0655g">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Pushkar0655g&amp;bg_color=0b090a&amp;color=d3d3d3&amp;line=e5383b&amp;point=ffffff&amp;area=true&amp;area_color=660708&amp;hide_border=true" width="100%" alt="GitHub contribution activity graph" />
+  </a>
+</div>
+
+<div align="center">
+
+  **Make it work. Make it reliable. Make it matter.**
+
+  <sub>Chirra Pushkar · <a href="https://github.com/Pushkar0655g?tab=repositories">Explore my GitHub</a></sub>
+
 </div>
